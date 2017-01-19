@@ -1,0 +1,22 @@
+List of improvements, new features and related projects planned for the future.
+
+## GUI
+* Increase the plotting performance
+* Add text explaining the nonstandard behaviour of the parameters button.
+* Improve the behaviour of the manual selection button
+* Add support for change the plotting parameters without reload the file
+
+## Batch Files
+* Support more file types
+* Add _Disable Force_ parameter
+* Extra parameters for personalise the Do_clustering() plotting.
+* New automatic algorithm
+
+## Documentation
+* Make a video tutorial explaining  the GUI
+* New documentation that include details about the GUI buttons
+* Make the Developer Wiki
+
+## Clustering Verification Tool 
+A GUI to read from Wave_clus and give the user extra information about the classes
+
