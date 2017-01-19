@@ -4,4 +4,4 @@
 
 Developer Wiki - Information about the internal implementation of Wave\_clus. 
 
-Planned Development - Features and reorganization planned for the future
+[Planned Development](https://github.com/csn-le/wave_clus/wiki/Planned-Development) - List of improvements, new features and related projects planned for the future.
