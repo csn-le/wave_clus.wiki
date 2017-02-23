@@ -1,6 +1,9 @@
 ##### - What should I change if I don’t like the automatic results?
 The main parameter to change is the temperature. You can also use the force button to add some of the non-clustered spikes to the already defined clusters.
 
+##### - How does the "manual" button work?
+The 'manual' button selects the spikes whose maximum or minimum over the selected samples resides inside the rectangle drawn manually.If the rectangle has less than 3 samples oh width, all the spikes with a sample inside the area will be select. Each "manual" button only works for the plot above and with its spikes.
+
 ##### - How can I run Wave\_clus faster?
 There are few tricks to run faster. First, if you have too many spikes, you can do clustering on a first segment that will define the clusters, and assign the remaining spikes via template matching (the templates being the clusters defined in the first segment). This is set with the parameter _max\_spk_. You can also use the option plot_average instead  of plot_all, since plotting all spike shapes may take too long.  If  you  just  want  to  check  a  short  segment  of  the  file  you  can  do  this 
 using the parameter _tmax_. If the functions of [FilterM](http://www.mathworks.com/matlabcentral/fileexchange/32261-filterm) are in the path, Wave\_clus will use them for reducing the time required for filtering the raw signal.
