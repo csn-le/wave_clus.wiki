@@ -3,7 +3,7 @@ List of improvements, new features and related projects planned for the future.
 ## GUI
 * Increase the plotting performance
 * ~~Add text explaining the nonstandard behaviour of the parameters button.~~
-* Improve the behaviour of the manual selection button
+* ~~Improve the behaviour of the manual selection button.~~
 * Add support for change the plotting parameters without reload the file
 
 ## Batch Files
@@ -16,7 +16,8 @@ List of improvements, new features and related projects planned for the future.
 * Make a video tutorial explaining  the GUI
 * New documentation that include details about the GUI buttons
 * Make the Developer Wiki
+* New Wiki page for inputs files and parameters
 
 ## Clustering Verification Tool 
-A GUI to read from Wave_clus and give the user extra information about the classes
+A GUI to read from Wave_clus and give the user extra information about the classes (a simple draf [here](https://github.com/ferchaure/celestina) )
 
