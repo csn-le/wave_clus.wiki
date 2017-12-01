@@ -1,5 +1,5 @@
 ##### - What should I change if I don’t like the automatic results?
-The main parameter to change is the temperature. You can also use the force button to add some of the non-clustered spikes to the already defined clusters.
+The main parameter to change is the temperature. You can also use the force button to add some of the non-clustered spikes to the already defined clusters. Remember to delete the current _times_filename.mat_ file.
 
 ##### - How does the "manual" button work?
 The 'manual' button selects the spikes whose maximum or minimum over the selected samples resides inside the rectangle drawn manually. If the rectangle has a width of less than 3 samples, all the spikes with a sample inside the area will be select. Each "manual" button only works for the plot above and with its spikes.
