@@ -7,6 +7,7 @@ List of improvements, new features and related projects planned for the future.
 * Add support for change the plotting parameters without reload the file
 
 ## Batch Files
+* Automatic  detection and removal of artifacts.
 * Support more file types
 * Add _Disable Force_ parameter
 * Extra parameters for personalise the Do_clustering() plotting.
