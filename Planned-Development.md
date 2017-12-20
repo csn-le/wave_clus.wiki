@@ -1,7 +1,7 @@
 List of improvements, new features and related projects planned for the future.
 
 ## GUI
-* Increase the plotting performance
+* ~~Increase the plotting performance
 * ~~Add text explaining the nonstandard behaviour of the parameters button.~~
 * ~~Improve the behaviour of the manual selection button.~~
 * Add support for change the plotting parameters without reload the file
@@ -11,6 +11,7 @@ List of improvements, new features and related projects planned for the future.
 * Add _Disable Force_ parameter
 * Extra parameters for personalise the Do_clustering() plotting.
 * New automatic algorithm
+* Add support to load matrix in .mat file as polytrode.
 
 ## Documentation
 * Make a video tutorial explaining  the GUI
