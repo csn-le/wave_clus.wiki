@@ -4,7 +4,8 @@ List of improvements, new features and related projects planned for the future.
 * ~~Increase the plotting performance.~~
 * ~~Add text explaining the nonstandard behaviour of the parameters button.~~
 * ~~Improve the behaviour of the manual selection button.~~
-* Add support for change the plotting parameters without reload the file
+* Add support for change the plotting parameters without reload the file.
+* Change manual callback to don't all the clusters again.
 
 ## Batch Files
 * Automatic  detection and removal of artifacts.
