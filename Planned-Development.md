@@ -7,6 +7,7 @@ List of improvements, new features and related projects planned for the future.
 * Add support for change the plotting parameters without reload the file.
 * Change manual callback to don't all the clusters again.
 * Change reject callback to remove spikes from general spike plot.
+* Fix all button next click will unfix all.
 
 ## Batch Files
 * Improve the performance of feature extraction.
