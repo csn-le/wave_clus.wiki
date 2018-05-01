@@ -4,6 +4,6 @@
 
 Developer Wiki - Information about the internal implementation of Wave\_clus. 
 
-[Tips & Tricks](https://github.com/csn-le/wave_clus/wiki/) - Improve performance and usability.
+[Tips & Tricks](https://github.com/csn-le/wave_clus/wiki/Tips-&-Tricks) - Improve performance and usability.
 
 [Planned Development](https://github.com/csn-le/wave_clus/wiki/Planned-Development) - List of improvements, new features and related projects planned for the future.
