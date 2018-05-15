@@ -8,6 +8,7 @@ List of improvements, new features and related projects planned for the future.
 * Change manual callback to don't all the clusters again.
 * Change reject callback to remove spikes from general spike plot.
 * Fix all button next click will unfix all.
+* Close one window to close all of them
 
 ## Batch Files
 * Improve the performance of feature extraction.
