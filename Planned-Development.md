@@ -26,7 +26,7 @@ List of improvements, new features and related projects planned for the future.
 * New documentation that include details about the GUI buttons.
 * Make the Developer Wiki.
 * New Wiki page for inputs files and parameters.
-* Add polytrodes to main README.
+* ~~Add polytrodes to main README.~~
 
 ## Clustering Verification Tool 
 A GUI to read from Wave_clus and give the user extra information about the classes (a simple draf [here](https://github.com/ferchaure/celestina) )
