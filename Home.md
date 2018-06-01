@@ -1,5 +1,7 @@
 ### Topics
 
+[Polytrodes](https://github.com/csn-le/wave_clus/wiki/Polytrodes) - How to use Wave\_clus with polytrodes 
+
 [FAQs](https://github.com/csn-le/wave_clus/wiki/Frequently-Asked-Questions) - Frequently Asked Questions
 
 Developer Wiki - Information about the internal implementation of Wave\_clus. 
