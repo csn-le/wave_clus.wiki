@@ -1,4 +1,6 @@
-### Topics
+[Input Files](https://github.com/csn-le/wave_clus/wiki/Input-Files) - Data files than can be open and analyzed using wave_clus.
+
+[Ouput Files](https://github.com/csn-le/wave_clus/wiki/Output-Files) - Files created by Wave_clus as results.
 
 [Polytrodes](https://github.com/csn-le/wave_clus/wiki/Polytrodes) - How to use Wave\_clus with polytrodes 
 
