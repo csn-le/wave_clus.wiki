@@ -12,12 +12,12 @@ List of improvements, new features and related projects planned for the future.
 * ~~Remove extra images if the new ones are less.~~
 
 ## Batch Files
-* Improve the performance of feature extraction.
+* ~~Improve the performance of feature extraction.~~
 * Automatic  detection and removal of artifacts.
 * Support more file types.
 * Add _Disable Force_ parameter.
 * Extra parameters for personalise the Do_clustering() plotting.
-* New automatic algorithm.
+* ~~New automatic algorithm.~~
 * Add support to load matrix in .mat file as polytrode.
 * ~~Remove extra images if the new ones are less.~~
 
