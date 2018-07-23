@@ -9,8 +9,8 @@
    3. _'ml'_: We fit normal distributions (gaussians) to each cluster. We then calculate for each unsorted spike the probability of belonging to each cluster. The cluster with the highest probability is chosen and the spike is assigned to it. 'par.template_sdnum' is not used, thus all spikes are assigned to one of the clusters. 
    4. _'mahal'_: We take the Mahalonobis distance of an unsorted spike from each cluster and look the closest cluster. We then take the square root of the average Mahalonobis distance of the clustered spikes from their own cluster (averaged over each cluster). If this latter times 'par.tempalte_sdnum' is larger than the spikes distance from the cluster then the spike is accepted as a member of the cluster. 
 
-**par.template_k**: "# of nearest neighbours" used only if 'par.template_type' = 'nn'.
+**par.template_k**: "# of nearest neighbours, used only if 'par.template_type' = 'nn'.
 
-**par.template_k_min**: "min # of nn for vote" used only if 'par.template_type' = 'nn'.
+**par.template_k_min**: min # of nn for vote, used only if 'par.template_type' = 'nn'.
 
-**par.force_feature**: We can both use the wavelet coefficients or the whole spike shapes (all datapoints of a given spike). Usually the spike shapes are used because it's possible to have a noise or overlapping in the wavelets, but the distance in the spike shapes space is small.
+**par.force_feature**: We can both use the wavelet coefficients('wav') or all datapoints of a given spike ('spk'). Usually the spike shapes are used because it's possible to have a noise or overlapping in the wavelets, but the distance in the spike shapes space is small.
