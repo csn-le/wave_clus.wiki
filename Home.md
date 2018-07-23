@@ -8,7 +8,7 @@ A large amount of research in neurophysiology is based on the analysis of extrac
 
 * [Ouput Files](https://github.com/csn-le/wave_clus/wiki/Output-Files) - Files created by Wave_clus as results.
 
-* Graphical User Interface - How to use the GUI of Wave\_clus.
+* [Graphical User Interface](https://github.com/csn-le/wave_clus/wiki/Graphical-User-Interface) - How to use the GUI of Wave\_clus.
 
 * [Polytrodes](https://github.com/csn-le/wave_clus/wiki/Polytrodes) - How to use Wave\_clus with polytrodes.
 
